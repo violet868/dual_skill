@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grm_rubric"
+version = "0.1.0"
+description = "Reward Modeling with rubric"
+authors = [{ name="Qipeng Huang", email="qphuang@stu.suda.edu.cn" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

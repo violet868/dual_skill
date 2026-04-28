@@ -1,0 +1,37 @@
+pipeline: grm ##流程
+output_dir: /data/hqp/GRM/grm_rubric_save
+
+## inference parameter
+
+core:
+  backend: vllm
+  inference_model: /workspace/mnt/lxb_work/hf_dir/hf_model/Qwen/Qwen3-8B
+  inference_model_modality: language
+  workers: 8
+  tensor_parallel: 1
+  global_batch_size: 32
+  batch_size: 32
+  max_tokens: 16384
+  temperature: 0.7
+  top_p: 1.0
+  sampling_n: 1
+  qwen_think: False
+  agent_loop: null
+  agent_loop_concurrency: 8
+  interaction_name: skill_generation
+  max_turns: 3
+  use_policy_response_reward_gate: false
+  reward_gate_margin: 0.0
+  reward_workers: 1
+  reward_num_gpus: 1
+  reward_ray_address: null
+  ranking_model: null
+  ranking_model_modality: language
+  train_model: seqcls
+
+## metrics parameter
+pass_n: 1 
+
+metrics: grm_metrics
+metrics_cal: pass@1
+metrics_dir: /data/hqp/GRM/grm_rubric_save

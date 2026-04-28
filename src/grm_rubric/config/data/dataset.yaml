@@ -1,0 +1,8 @@
+
+dataset_loader: ""
+dataset_handler: ""
+
+dataset_file: /workspace/mnt/lxb_work/hqp_work/GRM/grm_rubric-data/benchmark/language/rewardbench/chat.jsonl
+
+prompt: raw
+prompt_temp: base

@@ -1,0 +1,11 @@
+
+# @package _global_
+hydra:
+  job_logging: {}
+  hydra_logging: {}
+
+defaults:
+  - inference: vllm
+  - data: dataset
+
+project_name: grm_rubric
